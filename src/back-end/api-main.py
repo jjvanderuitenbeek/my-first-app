@@ -15,7 +15,7 @@ def compute_square(n: int) -> int:
     return n * n
 
 
-# square function is decorated by fastapi get functie
+# square function is decorated by fastapi get functie, ofwel de square functie wordt in de get() functie gewrapped
 # ofwel: als iemand de fastapi get functie aanroept, wordt de functie square gepakt door de decorator
 @app.get("/square/{number}")
 def square(number: int):
